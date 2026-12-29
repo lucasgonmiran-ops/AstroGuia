@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroGuia: autoguiding for astrophotography</title>
+<meta name="description" content="Autoguiding for astrophotography on Windows. It learns your mount, works with N.I.N.A. and speaks English and Portuguese.">
+<meta property="og:title" content="AstroGuia">
+<meta property="og:description" content="Autoguiding for astrophotography on Windows.">
+<meta property="og:image" content="https://lucasgonmiran-ops.github.io/AstroGuia/img/sky_en.jpg">
+<meta name="theme-color" content="#160b2a">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <nav class="bar">
+    <span class="brand"><img src="img/icon.png" alt="" width="40" height="40">AstroGuia</span>
+    <span class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="pt" aria-pressed="false">Português</button>
+    </span>
+  </nav>
+  <div class="pitch">
+    <h1 data-pt="Estrelas redondas, foto após foto">Round stars, frame after frame</h1>
+    <p data-pt="O AstroGuia acompanha uma estrela e corrige a montagem enquanto a câmera está exposta. Grátis, para Windows 10 e 11.">AstroGuia follows a star and corrects your mount while the camera is exposing. Free, for Windows 10 and 11.</p>
+    <a class="get" id="get" href="https://github.com/lucasgonmiran-ops/AstroGuia/releases/latest/download/AstroGuia-Instalador.exe" data-pt="Baixar para Windows">Download for Windows</a>
+    <p class="fine" id="which" data-pt="Instalador de um arquivo só, para Windows de 64 bits">Single-file installer, 64-bit Windows</p>
+  </div>
+  <div class="demo">
+    <button type="button" id="guide" role="switch" aria-checked="false"><span class="knob"></span><span data-pt="Guiagem">Guiding</span></button>
+    <p id="says" aria-live="polite"></p>
+  </div>
+</header>
+
+<main>
+  <section class="look" aria-labelledby="look-h">
+    <h2 id="look-h" data-pt="Uma tela para a noite toda">One screen for the whole night</h2>
+    <div class="tabs" role="group" aria-labelledby="look-h">
+      <button type="button" data-shot="sky" aria-pressed="true" data-pt="Céu em tela cheia">Full-screen sky</button>
+      <button type="button" data-shot="cards" aria-pressed="false" data-pt="Cartões">Cards</button>
+      <button type="button" data-shot="polar" aria-pressed="false" data-pt="Alinhamento polar">Polar alignment</button>
+    </div>
+    <figure>
+      <img id="shot" src="img/sky_en.jpg" width="1600" height="900" alt="AstroGuia guiding on a star">
+      <figcaption data-pt="Telas do programa com dados de exemplo.">Program screens with sample data.</figcaption>
+    </figure>
+  </section>
+
+  <section class="does" aria-labelledby="does-h">
+    <h2 id="does-h" data-pt="O que ele faz">What it does</h2>
+    <dl>
+      <div><dt data-pt="Aprende a sua montagem">Learns your mount</dt><dd data-pt="A IA descobre o erro periódico, a folga da Dec e quanto do tremor é só seeing, e ajusta a própria força em RA enquanto guia. Os algoritmos do PHD2 também estão lá.">The guiding AI finds the periodic error, the Dec backlash and how much of the wobble is only seeing, and tunes its own strength in RA as it guides. The PHD2 algorithms are there too.</dd></div>
+      <div><dt data-pt="Alinha o polo">Aligns to the pole</dt><dd data-pt="Alinhamento de 3 e 2 pontos com o ASTAP, perto do polo ou longe dele, além de deriva e dos métodos do PHD2.">Three-point and two-point alignment with ASTAP, near the pole or away from it, plus drift and the PHD2 methods.</dd></div>
+      <div><dt data-pt="Trabalha com o N.I.N.A.">Works with N.I.N.A.</dt><dd data-pt="O instalador põe o AstroGuia na lista de guias do N.I.N.A. Programas feitos para o PHD2 também conseguem se conectar.">The installer adds AstroGuia to the N.I.N.A. guider list. Programs made for PHD2 can connect as well.</dd></div>
+      <div><dt data-pt="Conecta o seu equipamento">Connects your equipment</dt><dd data-pt="ASCOM, Alpaca, INDI e o driver direto das marcas de câmera guia. Um simulador deixa você conhecer tudo sem montar nada.">ASCOM, Alpaca, INDI and the makers' own drivers for guide cameras. A simulator lets you look around with nothing plugged in.</dd></div>
+      <div><dt data-pt="Conta como foi a noite">Tells you how the night went</dt><dd data-pt="Um relatório por noite, com gráficos, que pode chegar no seu e-mail quando a sequência termina.">One report per night, with graphs, which can be e-mailed to you when the sequence ends.</dd></div>
+    </dl>
+  </section>
+
+  <section class="install" id="install" aria-labelledby="install-h">
+    <h2 id="install-h" data-pt="Como instalar">How to install</h2>
+    <ol>
+      <li data-pt="Baixe e abra o instalador. Não pede senha de administrador.">Download the installer and open it. It does not ask for an administrator password.</li>
+      <li data-pt="O Windows pode avisar que protegeu o computador, porque o programa não tem assinatura paga. Clique em “Mais informações” e depois em “Executar assim mesmo”.">Windows may say it protected your PC, because the program has no paid signature. Click “More info”, then “Run anyway”.</li>
+      <li data-pt="Em Equipamento, escolha a câmera e a montagem, ou “Simulator” para só conhecer.">In Equipment, choose your camera and mount, or “Simulator” to just look around.</li>
+    </ol>
+    <p data-pt="Depois disso, o AstroGuia avisa ao abrir quando sai uma versão nova. Seus ajustes, a calibração e o que ele aprendeu continuam.">From then on, AstroGuia tells you on opening when a new version is out. Your settings, calibration and what it learned are kept.</p>
+    <p class="note" data-pt="O programa é novo: foi testado com simuladores e guiou poucas noites com equipamento de verdade. Na primeira noite fique por perto, e tenha o PHD2 instalado como reserva.">The program is new: it was tested with simulators and has guided only a few nights with real equipment. Stay close on your first night, and keep PHD2 installed as a backup.</p>
+  </section>
+
+  <section class="news" id="news" aria-labelledby="news-h" hidden>
+    <h2 id="news-h"></h2>
+    <ul id="notes"></ul>
+    <p class="fine"><a href="https://github.com/lucasgonmiran-ops/AstroGuia/releases" data-pt="Todas as versões">All versions</a></p>
+    <p class="fine sha" id="sha"></p>
+  </section>
+</main>
+
+<footer>
+  <p data-pt="O AstroGuia usa partes e ideias do PHD2, sob a licença BSD. Não é feito nem apoiado pela equipe do PHD2.">AstroGuia uses parts and ideas of PHD2, under the BSD licence. It is not made or endorsed by the PHD2 team.</p>
+  <p><a href="LICENCAS.txt" data-pt="Avisos de terceiros">Third-party notices</a></p>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
