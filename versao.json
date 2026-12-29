@@ -1,0 +1,17 @@
+{
+    "version":  "1.2.0",
+    "size":  61901824,
+    "sha256":  "efe42f6ac568a5863a3dec9ac1b5f5191013584234d5e951465f584171a3812e",
+    "notes":  {
+                  "pt":  [
+                             "O AstroGuia avisa ao abrir quando há versão nova e se atualiza com um clique",
+                             "O plugin do N.I.N.A. pode esperar: se o N.I.N.A. estiver aberto, ele é trocado depois que fechar",
+                             "Ligação opcional com placas OnStepX que corrigem o erro da rosca sozinhas (testada só em simulação)"
+                         ],
+                  "en":  [
+                             "AstroGuia tells you on opening when there is a new version, and updates with one click",
+                             "The N.I.N.A. plugin can wait: if N.I.N.A. is open, it is replaced after you close it",
+                             "Optional link to OnStepX boards that correct the worm error on their own (tested only in simulation)"
+                         ]
+              }
+}
