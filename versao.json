@@ -1,17 +1,19 @@
 {
-    "version":  "1.2.0",
-    "size":  61901824,
-    "sha256":  "efe42f6ac568a5863a3dec9ac1b5f5191013584234d5e951465f584171a3812e",
+    "version":  "1.2.1",
+    "size":  61899264,
+    "sha256":  "8bd12ef963d4c6349d23840cb737fac4d7630dd4698bff7b04c0937aa2df0bab",
     "notes":  {
                   "pt":  [
-                             "O AstroGuia avisa ao abrir quando há versão nova e se atualiza com um clique",
-                             "O plugin do N.I.N.A. pode esperar: se o N.I.N.A. estiver aberto, ele é trocado depois que fechar",
-                             "Ligação opcional com placas OnStepX que corrigem o erro da rosca sozinhas (testada só em simulação)"
+                             "Achar e acompanhar a estrela voltou a seguir as mesmas regras do PHD2",
+                             "A calibração faz as contas como o PHD2: vale calibrar de novo depois de atualizar",
+                             "O AstroGuia não pergunta mais nada à montagem enquanto um pulso está em andamento, como no PHD2",
+                             "O brilho da imagem ao vivo ficou estável"
                          ],
                   "en":  [
-                             "AstroGuia tells you on opening when there is a new version, and updates with one click",
-                             "The N.I.N.A. plugin can wait: if N.I.N.A. is open, it is replaced after you close it",
-                             "Optional link to OnStepX boards that correct the worm error on their own (tested only in simulation)"
+                             "Finding and following the star go back to the same rules as PHD2",
+                             "Calibration does its math like PHD2: calibrate again after updating",
+                             "AstroGuia no longer queries the mount while a pulse is running, like PHD2",
+                             "The brightness of the live image is steady"
                          ]
               }
 }
